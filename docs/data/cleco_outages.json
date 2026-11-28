@@ -1,6 +1,67 @@
 {
-  "cachedAtUtc": "2026-11-28T17:42:42.907395+00:00",
+  "cachedAtUtc": "2026-11-28T22:57:41.132464+00:00",
   "data": [
+    {
+      "affectedAreas": [
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000091127",
+            "outageDetailAttribute2": null
+          },
+          "lat": 29.830073,
+          "location": "ST. MARY",
+          "locationType": 2,
+          "lon": -91.648162,
+          "zipCode": "70544"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000145044",
+            "outageDetailAttribute2": null
+          },
+          "lat": 29.83033,
+          "location": "IBERIA",
+          "locationType": 2,
+          "lon": -91.647967,
+          "zipCode": "70544"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000145000",
+            "outageDetailAttribute2": null
+          },
+          "lat": 29.831001,
+          "location": "ST. MARTIN",
+          "locationType": 2,
+          "lon": -91.62986,
+          "zipCode": "70538"
+        }
+      ],
+      "affectedCount": 3,
+      "description": null,
+      "endTime": "11/28/2026 5:30:19 PM",
+      "extension": {
+        "outageAttribute1": "",
+        "outageAttribute2": null,
+        "outageAttribute3": null,
+        "outageAttribute4": null,
+        "outageAttribute5": null
+      },
+      "incidentId": "INC 8106075086",
+      "lastUpdateTime": "11/28/2026 16:47:20",
+      "lat": 29.830468,
+      "location": "Teche",
+      "locationType": 5,
+      "lon": -91.64199633333332,
+      "name": null,
+      "notes": "",
+      "outageType": 2,
+      "restorationTime": "17:30",
+      "serviceType": 1,
+      "startTime": "11/28/2026 15:13:00",
+      "status": 0,
+      "zipCode": null
+    },
     {
       "affectedAreas": [
         {
@@ -125,7 +186,7 @@
         "outageAttribute5": null
       },
       "incidentId": "INC 8106073483",
-      "lastUpdateTime": "11/28/2026 11:32:19",
+      "lastUpdateTime": "11/28/2026 16:47:20",
       "lat": 30.84393754545454,
       "location": "Coughlin",
       "locationType": 5,
@@ -143,30 +204,118 @@
       "affectedAreas": [
         {
           "extension": {
-            "outageDetailAttribute1": "6000176948",
+            "outageDetailAttribute1": "6000018775",
             "outageDetailAttribute2": null
           },
-          "lat": 30.277783,
-          "location": "ST. MARTIN",
+          "lat": 30.317507,
+          "location": "ST. TAMMANY",
           "locationType": 2,
-          "lon": -91.909533,
-          "zipCode": "70517"
+          "lon": -89.752753,
+          "zipCode": "70458"
         },
         {
           "extension": {
-            "outageDetailAttribute1": "6000111746",
+            "outageDetailAttribute1": "6000263912",
             "outageDetailAttribute2": null
           },
-          "lat": 30.277793,
-          "location": "ST. MARTIN",
+          "lat": 30.317548,
+          "location": "ST. TAMMANY",
           "locationType": 2,
-          "lon": -91.90952,
-          "zipCode": "70517"
+          "lon": -89.752137,
+          "zipCode": "70458"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000129891",
+            "outageDetailAttribute2": null
+          },
+          "lat": 30.317525,
+          "location": "ST. TAMMANY",
+          "locationType": 2,
+          "lon": -89.752276,
+          "zipCode": "70458"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000058453",
+            "outageDetailAttribute2": null
+          },
+          "lat": 30.317415,
+          "location": "ST. TAMMANY",
+          "locationType": 2,
+          "lon": -89.752208,
+          "zipCode": "70458"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000018581",
+            "outageDetailAttribute2": null
+          },
+          "lat": 30.317522,
+          "location": "ST. TAMMANY",
+          "locationType": 2,
+          "lon": -89.752276,
+          "zipCode": "70458"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000208837",
+            "outageDetailAttribute2": null
+          },
+          "lat": 30.317736,
+          "location": "ST. TAMMANY",
+          "locationType": 2,
+          "lon": -89.752356,
+          "zipCode": "70458"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000036640",
+            "outageDetailAttribute2": null
+          },
+          "lat": 30.317797,
+          "location": "ST. TAMMANY",
+          "locationType": 2,
+          "lon": -89.75187,
+          "zipCode": "70458"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000226237",
+            "outageDetailAttribute2": null
+          },
+          "lat": 30.317813,
+          "location": "ST. TAMMANY",
+          "locationType": 2,
+          "lon": -89.752442,
+          "zipCode": "70458"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000154243",
+            "outageDetailAttribute2": null
+          },
+          "lat": 30.317865,
+          "location": "ST. TAMMANY",
+          "locationType": 2,
+          "lon": -89.752343,
+          "zipCode": "70458"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000000166",
+            "outageDetailAttribute2": null
+          },
+          "lat": 30.31754,
+          "location": "ST. TAMMANY",
+          "locationType": 2,
+          "lon": -89.752269,
+          "zipCode": "70458"
         }
       ],
-      "affectedCount": 2,
+      "affectedCount": 10,
       "description": null,
-      "endTime": "11/28/2026 1:30:00 PM",
+      "endTime": "11/28/2026 6:30:00 PM",
       "extension": {
         "outageAttribute1": "",
         "outageAttribute2": null,
@@ -174,162 +323,18 @@
         "outageAttribute4": null,
         "outageAttribute5": null
       },
-      "incidentId": "INC 8106075050",
-      "lastUpdateTime": "11/28/2026 11:32:19",
-      "lat": 30.277788,
-      "location": "Breaux Bridge",
+      "incidentId": "INC 8106075090",
+      "lastUpdateTime": "11/28/2026 16:47:20",
+      "lat": 30.3176268,
+      "location": "Brown Switch Rd.",
       "locationType": 5,
-      "lon": -91.9095265,
+      "lon": -89.752293,
       "name": null,
       "notes": "",
       "outageType": 2,
-      "restorationTime": "13:30",
+      "restorationTime": "18:30",
       "serviceType": 1,
-      "startTime": "11/28/2026 09:29:05",
-      "status": 1,
-      "zipCode": null
-    },
-    {
-      "affectedAreas": [
-        {
-          "extension": {
-            "outageDetailAttribute1": "6000052964",
-            "outageDetailAttribute2": null
-          },
-          "lat": 30.01207,
-          "location": "IBERIA",
-          "locationType": 2,
-          "lon": -91.778743,
-          "zipCode": "70563"
-        },
-        {
-          "extension": {
-            "outageDetailAttribute1": "6000207265",
-            "outageDetailAttribute2": null
-          },
-          "lat": 30.011577,
-          "location": "IBERIA",
-          "locationType": 2,
-          "lon": -91.778843,
-          "zipCode": "70563"
-        },
-        {
-          "extension": {
-            "outageDetailAttribute1": "6000295497",
-            "outageDetailAttribute2": null
-          },
-          "lat": 30.012192,
-          "location": "IBERIA",
-          "locationType": 2,
-          "lon": -91.778222,
-          "zipCode": "70563"
-        },
-        {
-          "extension": {
-            "outageDetailAttribute1": "6000330000",
-            "outageDetailAttribute2": null
-          },
-          "lat": 30.012109,
-          "location": "IBERIA",
-          "locationType": 2,
-          "lon": -91.778472,
-          "zipCode": "70563"
-        },
-        {
-          "extension": {
-            "outageDetailAttribute1": "6000334905",
-            "outageDetailAttribute2": null
-          },
-          "lat": 30.01182,
-          "location": "IBERIA",
-          "locationType": 2,
-          "lon": -91.77838,
-          "zipCode": "70563"
-        }
-      ],
-      "affectedCount": 5,
-      "description": null,
-      "endTime": "11/28/2026 1:00:00 PM",
-      "extension": {
-        "outageAttribute1": "",
-        "outageAttribute2": null,
-        "outageAttribute3": null,
-        "outageAttribute4": null,
-        "outageAttribute5": null
-      },
-      "incidentId": "INC 8106075065",
-      "lastUpdateTime": "11/28/2026 11:32:19",
-      "lat": 30.011953600000005,
-      "location": "North New Iberia",
-      "locationType": 5,
-      "lon": -91.778532,
-      "name": null,
-      "notes": "",
-      "outageType": 2,
-      "restorationTime": "13:00",
-      "serviceType": 1,
-      "startTime": "11/28/2026 10:49:52",
-      "status": 1,
-      "zipCode": null
-    },
-    {
-      "affectedAreas": [
-        {
-          "extension": {
-            "outageDetailAttribute1": "6000071537",
-            "outageDetailAttribute2": null
-          },
-          "lat": 30.199479,
-          "location": "ACADIA",
-          "locationType": 2,
-          "lon": -92.367438,
-          "zipCode": "70526"
-        },
-        {
-          "extension": {
-            "outageDetailAttribute1": "6000219554",
-            "outageDetailAttribute2": null
-          },
-          "lat": 30.199482,
-          "location": "ACADIA",
-          "locationType": 2,
-          "lon": -92.36742,
-          "zipCode": "70526"
-        },
-        {
-          "extension": {
-            "outageDetailAttribute1": "6000012136",
-            "outageDetailAttribute2": null
-          },
-          "lat": 30.19948,
-          "location": "ACADIA",
-          "locationType": 2,
-          "lon": -92.367422,
-          "zipCode": "70526"
-        }
-      ],
-      "affectedCount": 3,
-      "description": null,
-      "endTime": "11/28/2026 1:15:00 PM",
-      "extension": {
-        "outageAttribute1": "",
-        "outageAttribute2": null,
-        "outageAttribute3": null,
-        "outageAttribute4": null,
-        "outageAttribute5": null
-      },
-      "incidentId": "INC 8106075068",
-      "lastUpdateTime": "11/28/2026 11:32:19",
-      "lat": 30.19948033333333,
-      "location": "Kaplan Road",
-      "locationType": 5,
-      "lon": -92.36742666666667,
-      "name": null,
-      "notes": "",
-      "outageType": 2,
-      "restorationTime": "13:15",
-      "serviceType": 1,
-      "startTime": "11/28/2026 11:12:54",
+      "startTime": "11/28/2026 16:19:26",
       "status": 1,
       "zipCode": null
     }
