@@ -1,437 +1,53 @@
 {
-  "cachedAtUtc": "2026-12-06T22:53:33.855139+00:00",
+  "cachedAtUtc": "2026-12-07T15:05:25.816885+00:00",
   "displayFieldName": "status",
   "features": [
     {
       "attributes": {
         "clustercount": 3,
         "id": null,
-        "numpeople": 15,
-        "objectid": 72508217,
-        "xmaximum": -10337248.6916339,
-        "xminimum": -10397358.7706774,
-        "ymaximum": 3935014.75828079,
-        "yminimum": 3886645.40678194
-      },
-      "geometry": {
-        "x": -93.06396282072357,
-        "y": 33.064282583344415
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 23,
-        "id": null,
-        "numpeople": 393,
-        "objectid": 72510962,
-        "xmaximum": -10036698.2964167,
-        "xminimum": -10096808.3754601,
-        "ymaximum": 3838276.05528309,
-        "yminimum": 3789906.70378425
-      },
-      "geometry": {
-        "x": -90.27311188575817,
-        "y": 32.3493052887571
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 13,
-        "id": null,
-        "numpeople": 347,
-        "objectid": 72510963,
-        "xmaximum": -10217028.533547,
-        "xminimum": -10277138.6125905,
-        "ymaximum": 3838276.05528309,
-        "yminimum": 3789906.70378425
-      },
-      "geometry": {
-        "x": -92.09630237176033,
-        "y": 32.47107456266078
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 6,
-        "id": null,
-        "numpeople": 233,
-        "objectid": 72510725,
-        "xmaximum": -9976588.21737324,
-        "xminimum": -10036698.2964167,
-        "ymaximum": 3838276.05528309,
-        "yminimum": 3789906.70378425
-      },
-      "geometry": {
-        "x": -90.11950307275099,
-        "y": 32.373769775041744
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 2,
-        "id": null,
-        "numpeople": 2,
-        "objectid": 72510964,
-        "xmaximum": -10277138.6125905,
-        "xminimum": -10337248.6916339,
-        "ymaximum": 3886645.40678194,
-        "yminimum": 3838276.05528309
-      },
-      "geometry": {
-        "x": -92.41013510161221,
-        "y": 32.74996067830379
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 9,
-        "id": null,
-        "numpeople": 56,
-        "objectid": 72510965,
-        "xmaximum": -10036698.2964167,
-        "xminimum": -10096808.3754601,
-        "ymaximum": 3451321.24329232,
-        "yminimum": 3402951.89179347
-      },
-      "geometry": {
-        "x": -90.48451791215423,
-        "y": 29.53355384558098
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 3,
-        "id": null,
-        "numpeople": 5,
-        "objectid": 72508952,
-        "xmaximum": -10096808.3754601,
-        "xminimum": -10156918.4545036,
-        "ymaximum": 3741537.3522854,
-        "yminimum": 3693168.00078655
-      },
-      "geometry": {
-        "x": -90.88156611022929,
-        "y": 31.566429785733124
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 1,
-        "id": "7603638",
-        "numpeople": 2,
-        "objectid": 72510726,
-        "xmaximum": -10036698.2964167,
-        "xminimum": -10096808.3754601,
-        "ymaximum": 3886645.40678194,
-        "yminimum": 3838276.05528309
-      },
-      "geometry": {
-        "x": -90.7009440081064,
-        "y": 32.820281590399674
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 1,
-        "id": "7603621",
-        "numpeople": 24,
-        "objectid": 72501719,
-        "xmaximum": -9976588.21737324,
-        "xminimum": -10036698.2964167,
-        "ymaximum": 3693168.00078655,
-        "yminimum": 3644798.64928771
-      },
-      "geometry": {
-        "x": -90.15759287360666,
-        "y": 31.113033575621696
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 1,
-        "id": "7603849",
-        "numpeople": 31,
-        "objectid": 72509636,
-        "xmaximum": -10277138.6125905,
-        "xminimum": -10337248.6916339,
-        "ymaximum": 3838276.05528309,
-        "yminimum": 3789906.70378425
-      },
-      "geometry": {
-        "x": -92.40577337491378,
-        "y": 32.407285771542455
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 5,
-        "id": null,
-        "numpeople": 5,
-        "objectid": 72510967,
-        "xmaximum": -10156918.4545036,
-        "xminimum": -10217028.533547,
-        "ymaximum": 3741537.3522854,
-        "yminimum": 3693168.00078655
-      },
-      "geometry": {
-        "x": -91.405883801188,
-        "y": 31.565620053691724
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 1,
-        "id": "7603656",
-        "numpeople": 1,
-        "objectid": 72505914,
-        "xmaximum": -10337248.6916339,
-        "xminimum": -10397358.7706774,
-        "ymaximum": 3789906.70378425,
-        "yminimum": 3741537.3522854
-      },
-      "geometry": {
-        "x": -92.86808996305668,
-        "y": 32.17860931883206
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 2,
-        "id": null,
-        "numpeople": 23,
-        "objectid": 72505915,
-        "xmaximum": -10277138.6125905,
-        "xminimum": -10337248.6916339,
-        "ymaximum": 3789906.70378425,
-        "yminimum": 3741537.3522854
-      },
-      "geometry": {
-        "x": -92.79772130890628,
-        "y": 32.16865617681296
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 6,
-        "id": null,
-        "numpeople": 17,
-        "objectid": 72509887,
-        "xmaximum": -10036698.2964167,
-        "xminimum": -10096808.3754601,
-        "ymaximum": 3644798.64928771,
-        "yminimum": 3596429.29778886
-      },
-      "geometry": {
-        "x": -90.4337982863919,
-        "y": 30.854990946588135
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 16,
-        "id": null,
-        "numpeople": 363,
-        "objectid": 72510480,
-        "xmaximum": -10036698.2964167,
-        "xminimum": -10096808.3754601,
-        "ymaximum": 3596429.29778886,
-        "yminimum": 3548059.94629001
-      },
-      "geometry": {
-        "x": -90.47866191078603,
-        "y": 30.50223101766219
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 3,
-        "id": null,
-        "numpeople": 11,
-        "objectid": 72510483,
+        "numpeople": 91,
+        "objectid": 72530062,
         "xmaximum": -9976588.21737324,
         "xminimum": -10036698.2964167,
         "ymaximum": 3886645.40678194,
         "yminimum": 3838276.05528309
       },
       "geometry": {
-        "x": -89.86034519729242,
-        "y": 32.812858446242195
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 1,
-        "id": "7603673",
-        "numpeople": 323,
-        "objectid": 72508659,
-        "xmaximum": -10337248.6916339,
-        "xminimum": -10397358.7706774,
-        "ymaximum": 3838276.05528309,
-        "yminimum": 3789906.70378425
-      },
-      "geometry": {
-        "x": -92.90534549581923,
-        "y": 32.23499820498112
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 2,
-        "id": null,
-        "numpeople": 7,
-        "objectid": 72510750,
-        "xmaximum": -10096808.3754601,
-        "xminimum": -10156918.4545036,
-        "ymaximum": 3838276.05528309,
-        "yminimum": 3789906.70378425
-      },
-      "geometry": {
-        "x": -90.81175613176181,
-        "y": 32.30579201252027
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 1,
-        "id": "7603343",
-        "numpeople": 13,
-        "objectid": 72510751,
-        "xmaximum": -9976588.21737324,
-        "xminimum": -10036698.2964167,
-        "ymaximum": 3789906.70378425,
-        "yminimum": 3741537.3522854
-      },
-      "geometry": {
-        "x": -89.82759363527273,
-        "y": 31.932249559812004
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 8,
-        "id": null,
-        "numpeople": 295,
-        "objectid": 72511012,
-        "xmaximum": -10036698.2964167,
-        "xminimum": -10096808.3754601,
-        "ymaximum": 3548059.94629001,
-        "yminimum": 3499690.59479117
-      },
-      "geometry": {
-        "x": -90.30107554446039,
-        "y": 30.075149209912503
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 8,
-        "id": null,
-        "numpeople": 84,
-        "objectid": 72511013,
-        "xmaximum": -10036698.2964167,
-        "xminimum": -10096808.3754601,
-        "ymaximum": 3499690.59479117,
-        "yminimum": 3451321.24329232
-      },
-      "geometry": {
-        "x": -90.37154809977318,
-        "y": 29.832738772894356
+        "x": -89.99555796216684,
+        "y": 32.744857757575105
       }
     },
     {
       "attributes": {
         "clustercount": 14,
         "id": null,
-        "numpeople": 120,
-        "objectid": 72511014,
+        "numpeople": 79,
+        "objectid": 72530671,
         "xmaximum": -10096808.3754601,
         "xminimum": -10156918.4545036,
         "ymaximum": 3596429.29778886,
         "yminimum": 3548059.94629001
       },
       "geometry": {
-        "x": -91.07244550565694,
-        "y": 30.49416439093517
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 5,
-        "id": null,
-        "numpeople": 28,
-        "objectid": 72511015,
-        "xmaximum": -9976588.21737324,
-        "xminimum": -10036698.2964167,
-        "ymaximum": 3548059.94629001,
-        "yminimum": 3499690.59479117
-      },
-      "geometry": {
-        "x": -90.12031396632656,
-        "y": 29.99637030593714
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 12,
-        "id": null,
-        "numpeople": 307,
-        "objectid": 72511016,
-        "xmaximum": -9976588.21737324,
-        "xminimum": -10036698.2964167,
-        "ymaximum": 3935014.75828079,
-        "yminimum": 3886645.40678194
-      },
-      "geometry": {
-        "x": -89.88073133007636,
-        "y": 33.087011142809935
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 3,
-        "id": null,
-        "numpeople": 45,
-        "objectid": 72509926,
-        "xmaximum": -10156918.4545036,
-        "xminimum": -10217028.533547,
-        "ymaximum": 3596429.29778886,
-        "yminimum": 3548059.94629001
-      },
-      "geometry": {
-        "x": -91.40385055338008,
-        "y": 30.48801738766071
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 2,
-        "id": null,
-        "numpeople": 18,
-        "objectid": 72509928,
-        "xmaximum": -9976588.21737324,
-        "xminimum": -10036698.2964167,
-        "ymaximum": 3644798.64928771,
-        "yminimum": 3596429.29778886
-      },
-      "geometry": {
-        "x": -89.87913818424053,
-        "y": 30.757771358633644
+        "x": -91.10598594270672,
+        "y": 30.42354981400245
       }
     },
     {
       "attributes": {
         "clustercount": 1,
-        "id": "7604251",
-        "numpeople": 1,
-        "objectid": 72510783,
-        "xmaximum": -10036698.2964167,
-        "xminimum": -10096808.3754601,
-        "ymaximum": 3693168.00078655,
-        "yminimum": 3644798.64928771
+        "id": "7605214",
+        "numpeople": 76,
+        "objectid": 72528817,
+        "xmaximum": -10277138.6125905,
+        "xminimum": -10337248.6916339,
+        "ymaximum": 3789906.70378425,
+        "yminimum": 3741537.3522854
       },
       "geometry": {
-        "x": -90.33768567790398,
-        "y": 31.15901977129511
+        "x": -92.7970653010178,
+        "y": 31.95951441508412
       }
     },
     {
@@ -439,223 +55,223 @@
         "clustercount": 4,
         "id": null,
         "numpeople": 8,
-        "objectid": 72510789,
-        "xmaximum": -10156918.4545036,
-        "xminimum": -10217028.533547,
-        "ymaximum": 3789906.70378425,
-        "yminimum": 3741537.3522854
-      },
-      "geometry": {
-        "x": -91.55844269728655,
-        "y": 32.026617056333485
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 14,
-        "id": null,
-        "numpeople": 156,
-        "objectid": 72510790,
+        "objectid": 72530441,
         "xmaximum": -10096808.3754601,
         "xminimum": -10156918.4545036,
         "ymaximum": 3548059.94629001,
         "yminimum": 3499690.59479117
       },
       "geometry": {
-        "x": -90.89194232501781,
-        "y": 30.189272751590337
+        "x": -90.86221391375865,
+        "y": 30.124512546497517
       }
     },
     {
       "attributes": {
         "clustercount": 2,
         "id": null,
-        "numpeople": 16,
-        "objectid": 72510791,
-        "xmaximum": -10217028.533547,
-        "xminimum": -10277138.6125905,
-        "ymaximum": 3548059.94629001,
-        "yminimum": 3499690.59479117
-      },
-      "geometry": {
-        "x": -92.15021197237809,
-        "y": 30.17228907518414
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 2,
-        "id": null,
-        "numpeople": 5,
-        "objectid": 72510792,
-        "xmaximum": -10096808.3754601,
-        "xminimum": -10156918.4545036,
-        "ymaximum": 3935014.75828079,
-        "yminimum": 3886645.40678194
-      },
-      "geometry": {
-        "x": -91.03614619389329,
-        "y": 33.07885164530109
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 6,
-        "id": null,
-        "numpeople": 116,
-        "objectid": 72510794,
-        "xmaximum": -9976588.21737324,
-        "xminimum": -10036698.2964167,
-        "ymaximum": 3499690.59479117,
-        "yminimum": 3451321.24329232
-      },
-      "geometry": {
-        "x": -90.07632459087255,
-        "y": 29.92177128203606
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 1,
-        "id": "7603589",
-        "numpeople": 7,
-        "objectid": 72502882,
+        "numpeople": 32,
+        "objectid": 72528819,
         "xmaximum": -10217028.533547,
         "xminimum": -10277138.6125905,
         "ymaximum": 3499690.59479117,
         "yminimum": 3451321.24329232
       },
       "geometry": {
-        "x": -92.17381040210672,
-        "y": 29.919099381708662
+        "x": -91.83069982909825,
+        "y": 29.894685926145595
       }
     },
     {
       "attributes": {
-        "clustercount": 2,
+        "clustercount": 3,
         "id": null,
-        "numpeople": 8,
-        "objectid": 72510683,
-        "xmaximum": -10096808.3754601,
-        "xminimum": -10156918.4545036,
-        "ymaximum": 3644798.64928771,
-        "yminimum": 3596429.29778886
-      },
-      "geometry": {
-        "x": -91.04249665417326,
-        "y": 31.074348952841518
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 1,
-        "id": "7603908",
-        "numpeople": 1,
-        "objectid": 72510903,
-        "xmaximum": -10217028.533547,
-        "xminimum": -10277138.6125905,
-        "ymaximum": 3596429.29778886,
-        "yminimum": 3548059.94629001
-      },
-      "geometry": {
-        "x": -91.93261093234753,
-        "y": 30.411940259174816
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 8,
-        "id": null,
-        "numpeople": 224,
-        "objectid": 72509573,
-        "xmaximum": -10096808.3754601,
-        "xminimum": -10156918.4545036,
-        "ymaximum": 3693168.00078655,
-        "yminimum": 3644798.64928771
-      },
-      "geometry": {
-        "x": -90.88011304210603,
-        "y": 31.246878361359176
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 5,
-        "id": null,
-        "numpeople": 28,
-        "objectid": 72508856,
-        "xmaximum": -10217028.533547,
-        "xminimum": -10277138.6125905,
-        "ymaximum": 3886645.40678194,
-        "yminimum": 3838276.05528309
-      },
-      "geometry": {
-        "x": -92.004374844176,
-        "y": 32.62304911910105
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 4,
-        "id": null,
-        "numpeople": 7,
-        "objectid": 72510364,
-        "xmaximum": -10036698.2964167,
-        "xminimum": -10096808.3754601,
-        "ymaximum": 3789906.70378425,
-        "yminimum": 3741537.3522854
-      },
-      "geometry": {
-        "x": -90.37066832264031,
-        "y": 32.052186689083705
-      }
-    },
-    {
-      "attributes": {
-        "clustercount": 1,
-        "id": "7596449",
         "numpeople": 3,
-        "objectid": 72495676,
+        "objectid": 72530443,
+        "xmaximum": -9976588.21737324,
+        "xminimum": -10036698.2964167,
+        "ymaximum": 3838276.05528309,
+        "yminimum": 3789906.70378425
+      },
+      "geometry": {
+        "x": -90.09656187452327,
+        "y": 32.390426063666155
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 1,
+        "id": "7605302",
+        "numpeople": 48,
+        "objectid": 72526740,
+        "xmaximum": -10217028.533547,
+        "xminimum": -10277138.6125905,
+        "ymaximum": 3596429.29778886,
+        "yminimum": 3548059.94629001
+      },
+      "geometry": {
+        "x": -92.21437599177553,
+        "y": 30.41540580455679
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 1,
+        "id": "7605575",
+        "numpeople": 3,
+        "objectid": 72530471,
+        "xmaximum": -10156918.4545036,
+        "xminimum": -10217028.533547,
+        "ymaximum": 3596429.29778886,
+        "yminimum": 3548059.94629001
+      },
+      "geometry": {
+        "x": -91.51400921521524,
+        "y": 30.511098844524657
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 3,
+        "id": null,
+        "numpeople": 3,
+        "objectid": 72530473,
+        "xmaximum": -10217028.533547,
+        "xminimum": -10277138.6125905,
+        "ymaximum": 3838276.05528309,
+        "yminimum": 3789906.70378425
+      },
+      "geometry": {
+        "x": -92.14182925692441,
+        "y": 32.483468906152126
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 2,
+        "id": null,
+        "numpeople": 2,
+        "objectid": 72530700,
         "xmaximum": -10096808.3754601,
         "xminimum": -10156918.4545036,
+        "ymaximum": 3644798.64928771,
+        "yminimum": 3596429.29778886
+      },
+      "geometry": {
+        "x": -91.09137479215131,
+        "y": 31.01985335930092
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 8,
+        "id": null,
+        "numpeople": 50,
+        "objectid": 72530701,
+        "xmaximum": -9976588.21737324,
+        "xminimum": -10036698.2964167,
+        "ymaximum": 3499690.59479117,
+        "yminimum": 3451321.24329232
+      },
+      "geometry": {
+        "x": -90.07958031730995,
+        "y": 29.949592399028184
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 3,
+        "id": null,
+        "numpeople": 15,
+        "objectid": 72530703,
+        "xmaximum": -10217028.533547,
+        "xminimum": -10277138.6125905,
         "ymaximum": 3886645.40678194,
         "yminimum": 3838276.05528309
       },
       "geometry": {
-        "x": -90.89644343735056,
-        "y": 32.87145692844656
+        "x": -92.00729009418143,
+        "y": 32.62021403541955
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 3,
+        "id": null,
+        "numpeople": 15,
+        "objectid": 72530704,
+        "xmaximum": -9976588.21737324,
+        "xminimum": -10036698.2964167,
+        "ymaximum": 3548059.94629001,
+        "yminimum": 3499690.59479117
+      },
+      "geometry": {
+        "x": -90.02579924191369,
+        "y": 29.977488645215715
       }
     },
     {
       "attributes": {
         "clustercount": 1,
-        "id": "7603969",
+        "id": "7605217",
+        "numpeople": 25,
+        "objectid": 72525631,
+        "xmaximum": -9976588.21737324,
+        "xminimum": -10036698.2964167,
+        "ymaximum": 3789906.70378425,
+        "yminimum": 3741537.3522854
+      },
+      "geometry": {
+        "x": -90.05052012116825,
+        "y": 32.10171340448917
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 2,
+        "id": null,
+        "numpeople": 6,
+        "objectid": 72530509,
+        "xmaximum": -10217028.533547,
+        "xminimum": -10277138.6125905,
+        "ymaximum": 3548059.94629001,
+        "yminimum": 3499690.59479117
+      },
+      "geometry": {
+        "x": -91.90904733759473,
+        "y": 30.067649585832147
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 1,
+        "id": "7597867",
         "numpeople": 1,
-        "objectid": 72507769,
+        "objectid": 72524858,
         "xmaximum": -10036698.2964167,
         "xminimum": -10096808.3754601,
-        "ymaximum": 3741537.3522854,
-        "yminimum": 3693168.00078655
+        "ymaximum": 3499690.59479117,
+        "yminimum": 3451321.24329232
       },
       "geometry": {
-        "x": -90.65833127785199,
-        "y": 31.533413259641936
+        "x": -90.52048246252994,
+        "y": 29.64340111696786
       }
     },
     {
       "attributes": {
         "clustercount": 1,
-        "id": "7603534",
-        "numpeople": 22,
-        "objectid": 72505466,
+        "id": "7605456",
+        "numpeople": 2,
+        "objectid": 72528691,
         "xmaximum": -10156918.4545036,
         "xminimum": -10217028.533547,
-        "ymaximum": 3693168.00078655,
-        "yminimum": 3644798.64928771
+        "ymaximum": 3838276.05528309,
+        "yminimum": 3789906.70378425
       },
       "geometry": {
-        "x": -91.30604614503574,
-        "y": 31.110173570593954
+        "x": -91.69587956055769,
+        "y": 32.49322006590567
       }
     },
     {
@@ -663,7 +279,7 @@
         "clustercount": 1,
         "id": "7589940",
         "numpeople": 1,
-        "objectid": 72487169,
+        "objectid": 72530155,
         "xmaximum": -9976588.21737324,
         "xminimum": -10036698.2964167,
         "ymaximum": 3451321.24329232,
@@ -672,6 +288,182 @@
       "geometry": {
         "x": -89.70223469546454,
         "y": 29.506048817216616
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 1,
+        "id": "7605486",
+        "numpeople": 3,
+        "objectid": 72529147,
+        "xmaximum": -10217028.533547,
+        "xminimum": -10277138.6125905,
+        "ymaximum": 3741537.3522854,
+        "yminimum": 3693168.00078655
+      },
+      "geometry": {
+        "x": -92.18201395914981,
+        "y": 31.69158248801327
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 4,
+        "id": null,
+        "numpeople": 39,
+        "objectid": 72530374,
+        "xmaximum": -10156918.4545036,
+        "xminimum": -10217028.533547,
+        "ymaximum": 3741537.3522854,
+        "yminimum": 3693168.00078655
+      },
+      "geometry": {
+        "x": -91.55551452744115,
+        "y": 31.627231817290053
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 3,
+        "id": null,
+        "numpeople": 5,
+        "objectid": 72530378,
+        "xmaximum": -10096808.3754601,
+        "xminimum": -10156918.4545036,
+        "ymaximum": 3886645.40678194,
+        "yminimum": 3838276.05528309
+      },
+      "geometry": {
+        "x": -90.91867208640909,
+        "y": 32.81607767492485
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 2,
+        "id": null,
+        "numpeople": 3,
+        "objectid": 72529177,
+        "xmaximum": -10096808.3754601,
+        "xminimum": -10156918.4545036,
+        "ymaximum": 3838276.05528309,
+        "yminimum": 3789906.70378425
+      },
+      "geometry": {
+        "x": -90.91049154220536,
+        "y": 32.35687257978935
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 2,
+        "id": null,
+        "numpeople": 4,
+        "objectid": 72530187,
+        "xmaximum": -10036698.2964167,
+        "xminimum": -10096808.3754601,
+        "ymaximum": 3451321.24329232,
+        "yminimum": 3402951.89179347
+      },
+      "geometry": {
+        "x": -90.25418195399587,
+        "y": 29.361142556623353
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 9,
+        "id": null,
+        "numpeople": 53,
+        "objectid": 72530578,
+        "xmaximum": -10036698.2964167,
+        "xminimum": -10096808.3754601,
+        "ymaximum": 3838276.05528309,
+        "yminimum": 3789906.70378425
+      },
+      "geometry": {
+        "x": -90.26395297171771,
+        "y": 32.340155737294694
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 6,
+        "id": null,
+        "numpeople": 48,
+        "objectid": 72530193,
+        "xmaximum": -10036698.2964167,
+        "xminimum": -10096808.3754601,
+        "ymaximum": 3596429.29778886,
+        "yminimum": 3548059.94629001
+      },
+      "geometry": {
+        "x": -90.38153883157673,
+        "y": 30.540348216663357
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 2,
+        "id": null,
+        "numpeople": 9,
+        "objectid": 72529969,
+        "xmaximum": -10096808.3754601,
+        "xminimum": -10156918.4545036,
+        "ymaximum": 3789906.70378425,
+        "yminimum": 3741537.3522854
+      },
+      "geometry": {
+        "x": -90.87496817273028,
+        "y": 32.110340140910246
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 5,
+        "id": null,
+        "numpeople": 90,
+        "objectid": 72529971,
+        "xmaximum": -10036698.2964167,
+        "xminimum": -10096808.3754601,
+        "ymaximum": 3789906.70378425,
+        "yminimum": 3741537.3522854
+      },
+      "geometry": {
+        "x": -90.4053159349732,
+        "y": 32.16963043500474
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 1,
+        "id": "7605463",
+        "numpeople": 8,
+        "objectid": 72529231,
+        "xmaximum": -10096808.3754601,
+        "xminimum": -10156918.4545036,
+        "ymaximum": 3693168.00078655,
+        "yminimum": 3644798.64928771
+      },
+      "geometry": {
+        "x": -90.89966069971504,
+        "y": 31.251931010109978
+      }
+    },
+    {
+      "attributes": {
+        "clustercount": 1,
+        "id": "7605495",
+        "numpeople": 1,
+        "objectid": 72529274,
+        "xmaximum": -10156918.4545036,
+        "xminimum": -10217028.533547,
+        "ymaximum": 3789906.70378425,
+        "yminimum": 3741537.3522854
+      },
+      "geometry": {
+        "x": -91.60399767526174,
+        "y": 31.966429562891282
       }
     }
   ],
