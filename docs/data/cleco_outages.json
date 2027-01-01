@@ -1,6 +1,118 @@
 {
-  "cachedAtUtc": "2027-01-01T03:19:07.304526+00:00",
-  "data": [],
+  "cachedAtUtc": "2027-01-01T11:32:52.640244+00:00",
+  "data": [
+    {
+      "affectedAreas": [
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000299678",
+            "outageDetailAttribute2": null
+          },
+          "lat": 32.047276,
+          "location": "DESOTO",
+          "locationType": 2,
+          "lon": -93.70007,
+          "zipCode": "71052"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000237749",
+            "outageDetailAttribute2": null
+          },
+          "lat": 32.047431,
+          "location": "DESOTO",
+          "locationType": 2,
+          "lon": -93.700253,
+          "zipCode": "71052"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000269643",
+            "outageDetailAttribute2": null
+          },
+          "lat": 32.048122,
+          "location": "DESOTO",
+          "locationType": 2,
+          "lon": -93.701123,
+          "zipCode": "71052"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000348544",
+            "outageDetailAttribute2": null
+          },
+          "lat": 32.048122,
+          "location": "DESOTO",
+          "locationType": 2,
+          "lon": -93.701123,
+          "zipCode": "71052"
+        }
+      ],
+      "affectedCount": 4,
+      "description": null,
+      "endTime": "1/1/2027 6:15:00 AM",
+      "extension": {
+        "outageAttribute1": "",
+        "outageAttribute2": null,
+        "outageAttribute3": null,
+        "outageAttribute4": null,
+        "outageAttribute5": null
+      },
+      "incidentId": "INC 8106082284",
+      "lastUpdateTime": "01/01/2027 05:24:55",
+      "lat": 32.04773775,
+      "location": "Mansfield",
+      "locationType": 5,
+      "lon": -93.70064225,
+      "name": null,
+      "notes": "",
+      "outageType": 2,
+      "restorationTime": "06:15",
+      "serviceType": 1,
+      "startTime": "01/01/2027 03:19:49",
+      "status": 1,
+      "zipCode": null
+    },
+    {
+      "affectedAreas": [
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000038947",
+            "outageDetailAttribute2": null
+          },
+          "lat": 32.019134,
+          "location": "DESOTO",
+          "locationType": 2,
+          "lon": -93.721504,
+          "zipCode": "71052"
+        }
+      ],
+      "affectedCount": 1,
+      "description": null,
+      "endTime": "1/1/2027 5:22:15 AM",
+      "extension": {
+        "outageAttribute1": "",
+        "outageAttribute2": null,
+        "outageAttribute3": null,
+        "outageAttribute4": null,
+        "outageAttribute5": null
+      },
+      "incidentId": "INC 8106082286",
+      "lastUpdateTime": "01/01/2027 05:24:55",
+      "lat": 32.019134,
+      "location": "Mansfield",
+      "locationType": 5,
+      "lon": -93.721504,
+      "name": null,
+      "notes": "",
+      "outageType": 2,
+      "restorationTime": "05:22",
+      "serviceType": 1,
+      "startTime": "01/01/2027 03:36:04",
+      "status": 1,
+      "zipCode": null
+    }
+  ],
   "sourceName": "Cleco outage map API",
   "status": {
     "code": 200,
