@@ -1,6 +1,196 @@
 {
-  "cachedAtUtc": "2027-01-01T19:00:03.038656+00:00",
-  "data": [],
+  "cachedAtUtc": "2027-01-02T14:30:28.847680+00:00",
+  "data": [
+    {
+      "affectedAreas": [
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000316485",
+            "outageDetailAttribute2": null
+          },
+          "lat": 31.400165,
+          "location": "SABINE",
+          "locationType": 2,
+          "lon": -93.629589,
+          "zipCode": "71449"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000185533",
+            "outageDetailAttribute2": null
+          },
+          "lat": 31.400182,
+          "location": "SABINE",
+          "locationType": 2,
+          "lon": -93.629607,
+          "zipCode": "71449"
+        }
+      ],
+      "affectedCount": 2,
+      "description": null,
+      "endTime": "1/2/2027 8:45:00 AM",
+      "extension": {
+        "outageAttribute1": "",
+        "outageAttribute2": null,
+        "outageAttribute3": null,
+        "outageAttribute4": null,
+        "outageAttribute5": null
+      },
+      "incidentId": "INC 8106082386",
+      "lastUpdateTime": "01/02/2027 08:20:00",
+      "lat": 31.4001735,
+      "location": "Many 138",
+      "locationType": 5,
+      "lon": -93.62959799999999,
+      "name": null,
+      "notes": "",
+      "outageType": 2,
+      "restorationTime": "08:45",
+      "serviceType": 1,
+      "startTime": "01/02/2027 06:36:28",
+      "status": 1,
+      "zipCode": null
+    },
+    {
+      "affectedAreas": [
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000066517",
+            "outageDetailAttribute2": null
+          },
+          "lat": 30.825331,
+          "location": "EVANGELINE",
+          "locationType": 2,
+          "lon": -92.329107,
+          "zipCode": "70586"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000258076",
+            "outageDetailAttribute2": null
+          },
+          "lat": 30.825331,
+          "location": "EVANGELINE",
+          "locationType": 2,
+          "lon": -92.329107,
+          "zipCode": "70586"
+        }
+      ],
+      "affectedCount": 2,
+      "description": null,
+      "endTime": "1/2/2027 9:45:00 AM",
+      "extension": {
+        "outageAttribute1": "",
+        "outageAttribute2": null,
+        "outageAttribute3": null,
+        "outageAttribute4": null,
+        "outageAttribute5": null
+      },
+      "incidentId": "INC 8106082388",
+      "lastUpdateTime": "01/02/2027 08:20:00",
+      "lat": 30.825331,
+      "location": "Morrison Corner",
+      "locationType": 5,
+      "lon": -92.329107,
+      "name": null,
+      "notes": "",
+      "outageType": 2,
+      "restorationTime": "09:45",
+      "serviceType": 1,
+      "startTime": "01/02/2027 07:30:18",
+      "status": 1,
+      "zipCode": null
+    },
+    {
+      "affectedAreas": [
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000070714",
+            "outageDetailAttribute2": null
+          },
+          "lat": 31.477552,
+          "location": "GRANT",
+          "locationType": 2,
+          "lon": -92.491223,
+          "zipCode": "71423"
+        }
+      ],
+      "affectedCount": 1,
+      "description": null,
+      "endTime": "1/2/2027 10:00:00 AM",
+      "extension": {
+        "outageAttribute1": "",
+        "outageAttribute2": null,
+        "outageAttribute3": null,
+        "outageAttribute4": null,
+        "outageAttribute5": null
+      },
+      "incidentId": "INC 8106082389",
+      "lastUpdateTime": "01/02/2027 08:20:00",
+      "lat": 31.477552,
+      "location": "Bentley",
+      "locationType": 5,
+      "lon": -92.491223,
+      "name": null,
+      "notes": "",
+      "outageType": 2,
+      "restorationTime": "10:00",
+      "serviceType": 1,
+      "startTime": "01/02/2027 07:45:17",
+      "status": 1,
+      "zipCode": null
+    },
+    {
+      "affectedAreas": [
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000161076",
+            "outageDetailAttribute2": null
+          },
+          "lat": 30.504972,
+          "location": "ST. LANDRY",
+          "locationType": 2,
+          "lon": -92.422332,
+          "zipCode": "70535"
+        },
+        {
+          "extension": {
+            "outageDetailAttribute1": "6000134238",
+            "outageDetailAttribute2": null
+          },
+          "lat": 30.505457,
+          "location": "ST. LANDRY",
+          "locationType": 2,
+          "lon": -92.422458,
+          "zipCode": "70535"
+        }
+      ],
+      "affectedCount": 2,
+      "description": null,
+      "endTime": "1/2/2027 10:00:00 AM",
+      "extension": {
+        "outageAttribute1": "",
+        "outageAttribute2": null,
+        "outageAttribute3": null,
+        "outageAttribute4": null,
+        "outageAttribute5": null
+      },
+      "incidentId": "INC 8106082390",
+      "lastUpdateTime": "01/02/2027 08:20:00",
+      "lat": 30.5052145,
+      "location": "Eighth Street (Eunice)",
+      "locationType": 5,
+      "lon": -92.422395,
+      "name": null,
+      "notes": "",
+      "outageType": 2,
+      "restorationTime": "10:00",
+      "serviceType": 1,
+      "startTime": "01/02/2027 07:51:00",
+      "status": 1,
+      "zipCode": null
+    }
+  ],
   "sourceName": "Cleco outage map API",
   "status": {
     "code": 200,
